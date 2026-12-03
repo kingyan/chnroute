@@ -840,7 +840,6 @@ add list=cnip address=81.173.20.0/22
 add list=cnip address=81.173.28.0/24
 add list=cnip address=82.22.30.0/23
 add list=cnip address=82.38.7.0/24
-add list=cnip address=82.108.77.0/24
 add list=cnip address=82.108.198.0/23
 add list=cnip address=82.109.96.0/23
 add list=cnip address=82.110.234.0/23
@@ -954,7 +953,7 @@ add list=cnip address=101.251.0.0/22
 add list=cnip address=101.251.80.0/20
 add list=cnip address=101.251.128.0/19
 add list=cnip address=101.251.160.0/20
-add list=cnip address=101.251.176.0/22
+add list=cnip address=101.251.176.0/21
 add list=cnip address=101.251.192.0/18
 add list=cnip address=101.252.0.0/15
 add list=cnip address=101.254.0.0/20
@@ -974,6 +973,7 @@ add list=cnip address=103.3.128.0/22
 add list=cnip address=103.3.136.0/21
 add list=cnip address=103.3.152.0/21
 add list=cnip address=103.5.52.0/24
+add list=cnip address=103.5.168.0/22
 add list=cnip address=103.5.192.0/23
 add list=cnip address=103.5.194.0/24
 add list=cnip address=103.6.220.0/22
@@ -1428,7 +1428,6 @@ add list=cnip address=103.208.12.0/22
 add list=cnip address=103.208.48.0/22
 add list=cnip address=103.209.112.0/22
 add list=cnip address=103.209.136.0/22
-add list=cnip address=103.210.160.0/22
 add list=cnip address=103.210.170.0/23
 add list=cnip address=103.211.44.0/22
 add list=cnip address=103.211.220.0/22
@@ -1478,6 +1477,7 @@ add list=cnip address=103.222.40.0/22
 add list=cnip address=103.222.176.0/21
 add list=cnip address=103.222.184.0/22
 add list=cnip address=103.222.216.0/22
+add list=cnip address=103.223.16.0/22
 add list=cnip address=103.223.132.0/22
 add list=cnip address=103.223.144.0/20
 add list=cnip address=103.224.220.0/22
@@ -1685,7 +1685,14 @@ add list=cnip address=110.40.13.0/24
 add list=cnip address=110.40.14.0/23
 add list=cnip address=110.40.16.0/24
 add list=cnip address=110.40.128.0/17
-add list=cnip address=110.41.0.0/16
+add list=cnip address=110.41.0.0/17
+add list=cnip address=110.41.128.0/18
+add list=cnip address=110.41.192.0/20
+add list=cnip address=110.41.208.0/23
+add list=cnip address=110.41.211.0/24
+add list=cnip address=110.41.212.0/22
+add list=cnip address=110.41.216.0/21
+add list=cnip address=110.41.224.0/19
 add list=cnip address=110.42.0.0/15
 add list=cnip address=110.51.0.0/16
 add list=cnip address=110.52.0.0/15
@@ -2085,8 +2092,13 @@ add list=cnip address=117.48.104.0/21
 add list=cnip address=117.48.112.0/20
 add list=cnip address=117.48.128.0/19
 add list=cnip address=117.48.160.0/20
-add list=cnip address=117.48.192.0/20
-add list=cnip address=117.48.216.0/21
+add list=cnip address=117.48.192.0/24
+add list=cnip address=117.48.195.0/24
+add list=cnip address=117.48.196.0/22
+add list=cnip address=117.48.200.0/21
+add list=cnip address=117.48.216.0/23
+add list=cnip address=117.48.218.0/24
+add list=cnip address=117.48.220.0/22
 add list=cnip address=117.48.224.0/20
 add list=cnip address=117.50.0.0/16
 add list=cnip address=117.51.128.0/19
@@ -2431,7 +2443,8 @@ add list=cnip address=120.132.0.0/18
 add list=cnip address=120.132.64.0/19
 add list=cnip address=120.132.96.0/20
 add list=cnip address=120.132.112.0/24
-add list=cnip address=120.132.116.0/22
+add list=cnip address=120.132.117.0/24
+add list=cnip address=120.132.118.0/23
 add list=cnip address=120.132.120.0/21
 add list=cnip address=120.132.128.0/17
 add list=cnip address=120.133.0.0/16
@@ -2596,8 +2609,7 @@ add list=cnip address=122.248.48.0/21
 add list=cnip address=122.248.56.0/22
 add list=cnip address=123.4.0.0/14
 add list=cnip address=123.8.0.0/13
-add list=cnip address=123.49.192.0/23
-add list=cnip address=123.49.194.0/24
+add list=cnip address=123.49.192.0/22
 add list=cnip address=123.49.231.0/24
 add list=cnip address=123.49.240.0/24
 add list=cnip address=123.49.242.0/23
@@ -2776,7 +2788,13 @@ add list=cnip address=132.237.134.0/24
 add list=cnip address=134.175.0.0/16
 add list=cnip address=138.252.72.0/23
 add list=cnip address=139.5.60.0/22
-add list=cnip address=139.9.0.0/17
+add list=cnip address=139.9.0.0/18
+add list=cnip address=139.9.64.0/19
+add list=cnip address=139.9.96.0/23
+add list=cnip address=139.9.98.0/24
+add list=cnip address=139.9.100.0/22
+add list=cnip address=139.9.104.0/21
+add list=cnip address=139.9.112.0/20
 add list=cnip address=139.9.128.0/18
 add list=cnip address=139.9.192.0/19
 add list=cnip address=139.9.224.0/20
@@ -2831,7 +2849,7 @@ add list=cnip address=140.250.0.0/16
 add list=cnip address=140.255.0.0/16
 add list=cnip address=141.11.210.0/24
 add list=cnip address=141.11.219.0/24
-add list=cnip address=141.229.14.0/23
+add list=cnip address=141.229.14.0/24
 add list=cnip address=141.229.20.0/24
 add list=cnip address=142.86.252.0/22
 add list=cnip address=143.20.246.0/24
@@ -2993,7 +3011,6 @@ add list=cnip address=157.122.0.0/16
 add list=cnip address=157.148.0.0/16
 add list=cnip address=157.156.0.0/16
 add list=cnip address=157.254.227.0/24
-add list=cnip address=157.254.231.0/24
 add list=cnip address=157.255.0.0/16
 add list=cnip address=158.140.252.0/23
 add list=cnip address=158.140.255.0/24
@@ -3027,7 +3044,6 @@ add list=cnip address=162.105.0.0/16
 add list=cnip address=162.128.248.0/24
 add list=cnip address=162.222.90.0/24
 add list=cnip address=163.0.0.0/16
-add list=cnip address=163.5.53.0/24
 add list=cnip address=163.5.79.0/24
 add list=cnip address=163.5.166.0/24
 add list=cnip address=163.47.4.0/22
@@ -3349,6 +3365,7 @@ add list=cnip address=202.38.164.0/22
 add list=cnip address=202.38.184.0/21
 add list=cnip address=202.38.192.0/18
 add list=cnip address=202.41.152.0/21
+add list=cnip address=202.41.200.0/22
 add list=cnip address=202.41.240.0/20
 add list=cnip address=202.46.224.0/22
 add list=cnip address=202.46.228.0/23
